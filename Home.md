@@ -7,7 +7,7 @@ Some example fitting results on the HELEN database, created with the `fit-model`
 
 | []() |  |  |
 | :---: | :---: | :---: |
-| <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/296961468_1.png" alt="HELEN fitting result" height="250px"> | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2978322154_1.png" alt="HELEN fitting result" height="250px"> | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2983130985_1.png" alt="HELEN fitting result" height="250px"> |
+| <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/296961468_1.png" alt="HELEN fitting result" height="250px"> | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2978322154_1.png" alt="HELEN fitting result" height="250px"> | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2983130985_1.png" alt="HELEN fitting result" height="180px"> |
 | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2985256877_1.png" alt="HELEN fitting result" height="250px"> | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2986046144_1.png" alt="HELEN fitting result" height="250px"> | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/3051765471_2.png" alt="HELEN fitting result" height="250px"> |
 
 
