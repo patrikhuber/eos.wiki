@@ -13,4 +13,7 @@ Some example fitting results on the HELEN database, created with the `fit-model`
 
 ### Using the library with the Basel Face Model (BFM)
 
-Todo: Add description of the two conversion scripts that need to be run.
+If you want to use the [Basel Face Model](http://faces.cs.unibas.ch/bfm/main.php?nav=1-0&id=basel_face_model) with eos, you can convert it to the cereal format that eos uses using the following steps:
+
+* Run [share/convert_bfm2009_to_raw_binary.m](https://github.com/patrikhuber/eos/blob/master/share/convert_bfm2009_to_raw_binary.m) in Matlab to convert the BFM Matlab file to a binary blob
+* Run [utils/bfm-binary-to-cereal](https://github.com/patrikhuber/eos/blob/master/utils/bfm-binary-to-cereal.cpp) to convert this binary blob into the eos cereal model format.
