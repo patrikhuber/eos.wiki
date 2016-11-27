@@ -1,5 +1,3 @@
-# Welcome to the eos wiki!
-
 Here you can find some additional information of things that are not mentioned in the front-page [README.md](https://github.com/patrikhuber/eos).
 
 
