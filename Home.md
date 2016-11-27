@@ -1,14 +1,15 @@
-Welcome to the eos wiki!
+# Welcome to the eos wiki!
 
 Here you can find some additional information of things that are not mentioned in the front-page [README.md](https://github.com/patrikhuber/eos).
 
 
-Some example fittings created with the `fit-model` example app:
+Some example fitting results created with the `fit-model` example app:
 
-| Fittings on HELEN |  |
-| --- | --- |
-| Add pic | Add pic |
-| Add pic | Add pic |
+| Example fitting results on HELEN |  |  |
+| --- | --- | --- |
+| <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/296961468_1.png" alt="HELEN fitting result" width="250px"> | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2978322154_1.png" alt="HELEN fitting result" width="250px"> | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2983130985_1.png" alt="HELEN fitting result" width="250px"> |
+| <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2985256877_1.png" alt="HELEN fitting result" width="250px"> | <img src="https://github.com/patrikhuber/eos/wiki/images/helen-fitting-results/2986046144_1.png" alt="HELEN fitting result" width="250px"> |   |
+
 
 More example fittings: [Todo, link to another wiki page].
 
