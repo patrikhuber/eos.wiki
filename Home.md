@@ -16,15 +16,24 @@ Some example fitting results on the HELEN database, created with the `fit-model`
 
 To use the [Basel Face Model 2009](http://faces.cs.unibas.ch/bfm/main.php?nav=1-0&id=basel_face_model) in eos, you can convert it to the format that eos uses with the Python script in [share/scripts/convert-bfm2009-to-eos.py](https://github.com/patrikhuber/eos/blob/master/share/scripts/convert-bfm2009-to-eos.py). It will read the `PublicMM1/01_MorphableModel.mat` file from the BFM2009 distribution and save an eos `.bin` model.
 
-If you want to perform any serious fitting, a `model_contours.json` and `edge_topology.json` file for the BFM is required as well. These two files are offered without any guarantees and are possibly untested:
+If you want to perform any serious fitting, a `model_contours.json` and `edge_topology.json` file for the BFM is required as well:
+
+* Todo: ibug_to_bfm2009.txt
 
 * [model_contours_bfm.json.txt](https://github.com/patrikhuber/eos/files/997408/model_contours_bfm.json.txt) (remove the .txt at the end, GitHub doesn't allow to upload .json files). This file is fairly easy to create as you just need to mark a number of vertices along the left and right contour that correspond to ibug landmarks.
 
-* [bfm_edge_topology.json](https://patrikhuber.ch/files/github/bfm_edge_topology.json). This file is actually taken from https://github.com/waps101/3DMM_edges and just converted to json.
+* [bfm2009_edge_topology.json](https://patrikhuber.ch/files/github/bfm2009_edge_topology.json). This file is actually taken from https://github.com/waps101/3DMM_edges and just converted to json.
 
 #### BFM2017
 
-According to the authors, the [Basel Face Model 2017](http://faces.cs.unibas.ch/bfm/bfm2017.html) has the same topology as the BFM2009, so the `ibug_to_bfm.txt` file in the repository and the `model_contours_bfm.json` file linked above should be valid. The `bfm_edge_topology.json` may needs to be recomputed, as the BFM2017 does not contain the mouth interior (and the `face12` variant of the model has much fewer vertices anyway).
+To use the [Basel Face Model 2017](http://faces.cs.unibas.ch/bfm/bfm2017.html) in eos, there is also a Python script to convert it: [share/scripts/convert-bfm2017-to-eos.py](https://github.com/patrikhuber/eos/blob/master/share/scripts/convert-bfm2017-to-eos.py). It will read the `model2017-1_bfm_nomouth.h5` or `model2017-1_face12_nomouth.h5` file from the BFM2017 download and save an eos `.bin` model.
+**The script will convert the PCA expression model of the BFM2017 as well. To use the BFM2017 in eos, you currently need to use the `devel` branch of eos.**
+
+* Todo: ibug_to_bfm2017 (head, not face12)
+
+* Todo: model_contours.json
+
+* Todo: bfm2017-1_bfm_nomouth_edge_topology.json or bfm2017-1_face12_nomouth_edge_topology.json. (patrikhuber.ch)
 
 ### Using the edge fitting with Canny edges
 
