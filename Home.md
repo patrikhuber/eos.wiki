@@ -16,13 +16,13 @@ Some example fitting results on the HELEN database, created with the `fit-model`
 
 To use the [Basel Face Model 2009](http://faces.cs.unibas.ch/bfm/main.php?nav=1-0&id=basel_face_model) in eos, you can convert it to the format that eos uses with the Python script in [share/scripts/convert-bfm2009-to-eos.py](https://github.com/patrikhuber/eos/blob/master/share/scripts/convert-bfm2009-to-eos.py). It will read the `PublicMM1/01_MorphableModel.mat` file from the BFM2009 distribution and save an eos `.bin` model.
 
-If you want to perform any serious fitting, a `model_contours.json` and `edge_topology.json` file for the BFM is required as well:
+The following files are required as well:
 
-* Todo: ibug_to_bfm2009.txt
+* 2D to 3D landmark correspondences. A basic version of some correspondences for ibug landmarks is provided in the file [share/ibug_to_bfm2009.txt](https://github.com/patrikhuber/eos/blob/master/share/ibug_to_bfm2009.txt).
 
-* [model_contours_bfm.json.txt](https://github.com/patrikhuber/eos/files/997408/model_contours_bfm.json.txt) (remove the .txt at the end, GitHub doesn't allow to upload .json files). This file is fairly easy to create as you just need to mark a number of vertices along the left and right contour that correspond to ibug landmarks.
+* A file defining which vertices of the BFM2009 should be used as left and right contour in the contour fitting. A basic version is provided in [share/bfm2009_model_contours.json](https://github.com/patrikhuber/eos/blob/master/share/bfm2009_model_contours.json), but it is not properly tested.
 
-* [bfm2009_edge_topology.json](https://patrikhuber.ch/files/github/bfm2009_edge_topology.json). This file is actually taken from https://github.com/waps101/3DMM_edges and just converted to json.
+* [bfm2009_edge_topology.json](https://patrikhuber.ch/files/github/bfm2009_edge_topology.json). This file is actually taken from https://github.com/waps101/3DMM_edges and just converted to eos's json format.
 
 #### BFM2017
 
