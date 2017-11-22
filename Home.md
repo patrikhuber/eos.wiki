@@ -31,7 +31,8 @@ To use the [Basel Face Model 2017](http://faces.cs.unibas.ch/bfm/bfm2017.html) i
 
 Note that the BFM2017 comes in two versions, `model2017-1_bfm_nomouth` and `model2017-1_face12_nomouth`, and they have a different mesh topology (i.e. the vertex indices for points on the face are different).
 
-* Todo: ibug_to_bfm2017-1_bfm_nomouth.txt. No file is provided for the `_face12_` version of the BFM, but it is easy to create - contributions are welcome.
+* 2D to 3D landmark correspondences. A basic version of some correspondences for ibug landmarks is provided in the file [share/ibug_to_bfm2017-1_bfm_nomouth.txt](https://github.com/patrikhuber/eos/blob/master/share/ibug_to_bfm2017-1_bfm_nomouth.txt). It's a starting point and may need some adjustments to get good fitting results.
+No file is provided for the `_face12_` version of the BFM, but it is easy to create - contributions are welcome.
 
 * Todo: bfm2017-1_bfm_nomouth_model_contours.json. The vertices chosen may need adjustments to improve the quality of the contour fitting. No file is provided for the `_face12_` version of the BFM, but it is easy to create - contributions are welcome.
 
