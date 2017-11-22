@@ -29,15 +29,14 @@ The following files are required as well:
 To use the [Basel Face Model 2017](http://faces.cs.unibas.ch/bfm/bfm2017.html) in eos, there is also a Python script to convert it: [share/scripts/convert-bfm2017-to-eos.py](https://github.com/patrikhuber/eos/blob/master/share/scripts/convert-bfm2017-to-eos.py). It will read the `model2017-1_bfm_nomouth.h5` or `model2017-1_face12_nomouth.h5` file from the BFM2017 download and save an eos `.bin` model.
 **The script will convert the PCA expression model of the BFM2017 as well. To use the BFM2017 in eos, you currently need to use the `devel` branch of eos.**
 
-Note that the BFM2017 comes in two versions, `model2017-1_bfm_nomouth` and `model2017-1_face12_nomouth`, and they have a different mesh topology (i.e. the vertex indices for points on the face are different).
+Note that the BFM2017 comes in two variants, `model2017-1_bfm_nomouth` and `model2017-1_face12_nomouth`, and they have a different mesh topology (i.e. the vertex indices for points on the face are different).
 
 * 2D to 3D landmark correspondences. A basic version of some correspondences for ibug landmarks is provided in the file [share/ibug_to_bfm2017-1_bfm_nomouth.txt](https://github.com/patrikhuber/eos/blob/master/share/ibug_to_bfm2017-1_bfm_nomouth.txt). It's a starting point and may need some adjustments to get good fitting results.
-No file is provided for the `_face12_` version of the BFM, but it is easy to create - contributions are welcome.
+No file is provided for the `_face12_` variant of the BFM, but it is easy to create - contributions are welcome.
 
-* Todo: bfm2017-1_bfm_nomouth_model_contours.json. The vertices chosen may need adjustments to improve the quality of the contour fitting. No file is provided for the `_face12_` version of the BFM, but it is easy to create - contributions are welcome.
+* Todo: bfm2017-1_bfm_nomouth_model_contours.json. The vertices chosen may need adjustments to improve the quality of the contour fitting. No file is provided for the `_face12_` variant of the BFM, but it is easy to create - contributions are welcome.
 
-* Todo: [bfm2017-1_bfm_nomouth_edge_topology.json](https://patrikhuber.ch/files/github/bfm2017-1_bfm_nomouth_edge_topology.json)
-[bfm2017-1_face12_nomouth_edge_topology.json](https://patrikhuber.ch/files/github/bfm2017-1_face12_nomouth_edge_topology.json)
+* [bfm2017-1_bfm_nomouth_edge_topology.json](https://patrikhuber.ch/files/github/bfm2017-1_bfm_nomouth_edge_topology.json) or [bfm2017-1_face12_nomouth_edge_topology.json](https://patrikhuber.ch/files/github/bfm2017-1_face12_nomouth_edge_topology.json), depending on the variant of the BFM that is used.
 These files are generated with the script [share/scripts/generate-edgestruct.py](https://github.com/patrikhuber/eos/blob/master/share/scripts/generate-edgestruct.py).
 
 ### Using the edge fitting with Canny edges
