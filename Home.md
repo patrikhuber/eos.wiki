@@ -34,7 +34,7 @@ Note that the BFM2017 comes in two variants, `model2017-1_bfm_nomouth` and `mode
 * 2D to 3D landmark correspondences. A basic version of some correspondences for ibug landmarks is provided in the file [share/ibug_to_bfm2017-1_bfm_nomouth.txt](https://github.com/patrikhuber/eos/blob/master/share/ibug_to_bfm2017-1_bfm_nomouth.txt). It's a starting point and may need some adjustments to get good fitting results.
 No file is provided for the `_face12_` variant of the BFM, but it is easy to create - contributions are welcome.
 
-* Todo: bfm2017-1_bfm_nomouth_model_contours.json. The vertices chosen may need adjustments to improve the quality of the contour fitting. No file is provided for the `_face12_` variant of the BFM, but it is easy to create - contributions are welcome.
+* [share/bfm2017-1_bfm_nomouth_model_contours.json](https://github.com/patrikhuber/eos/blob/master/share/bfm2017-1_bfm_nomouth_model_contours.json): The file defines which vertices of the BFM should be used as left and right contour in the contour fitting. The vertices chosen may need adjustments to improve the quality of the contour fitting. No file is provided for the `_face12_` variant of the BFM, but it is easy to create - contributions are welcome.
 
 * [bfm2017-1_bfm_nomouth_edge_topology.json](https://patrikhuber.ch/files/github/bfm2017-1_bfm_nomouth_edge_topology.json) or [bfm2017-1_face12_nomouth_edge_topology.json](https://patrikhuber.ch/files/github/bfm2017-1_face12_nomouth_edge_topology.json), depending on the variant of the BFM that is used.
 These files are generated with the script [share/scripts/generate-edgestruct.py](https://github.com/patrikhuber/eos/blob/master/share/scripts/generate-edgestruct.py).
