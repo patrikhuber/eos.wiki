@@ -5,7 +5,9 @@
 3. Add the following directories to your include path(you can change your file name)
   - your path to eos/3rdparty/boost_1_63_0
   - your path to eos/3rdparty/boost_1_63_0/lib64-msvc-14.0-xxx
-  - your path to eos/3rdparty/opencv/build
+  - your path to eos/3rdparty/opencv/build/include
+  - your path to eos/3rdparty/opencv/build/x64/vc15/bin
+  - your path to eos/3rdparty/opencv/build/x64/vc15/lib
 
 4. Use cmake-gui and eos/CMakeLists.txt to generate the VS project, and select which project to compile. For example, I check the boxes including EOS_BUILD_EXAMPLES, EOS_GENERATE_PYTHON_BINDINGS, which means compiling examples and python bindings.
 
