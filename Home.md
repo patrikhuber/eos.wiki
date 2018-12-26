@@ -27,7 +27,7 @@ The following files are required as well:
 #### BFM2017
 
 To use the [Basel Face Model 2017](http://faces.cs.unibas.ch/bfm/bfm2017.html) in eos, there is also a Python script to convert it: [share/scripts/convert-bfm2017-to-eos.py](https://github.com/patrikhuber/eos/blob/master/share/scripts/convert-bfm2017-to-eos.py). It will read the `model2017-1_bfm_nomouth.h5` or `model2017-1_face12_nomouth.h5` file from the BFM2017 download and save an eos `.bin` model.
-**The script can convert the PCA expression model of the BFM2017 as well. To use the expression part of the BFM2017 in eos, you currently need to use the `devel` branch of eos.**
+The script can convert the PCA expression model of the BFM2017 as well.
 
 Note that the BFM2017 comes in two variants, `model2017-1_bfm_nomouth` and `model2017-1_face12_nomouth`, and they have a different mesh topology (i.e. the vertex indices for points on the face are different).
 
